@@ -1,16 +1,20 @@
 import dotenv from "dotenv";
 dotenv.config();
-import express from "express";
 
-const app = express();
-app.use(express.json());
+console.log("hello world");
 
-const PORT = process.env.PORT || 3000;
+/* Uncomment the following lines to use Express */
+// import express from "express";
 
-app.get("/", (req, res) => {
-  res.send("Hello World!");
-});
+// const app = express();
+// app.use(express.json());
 
-app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
-});
+// const PORT = process.env.PORT || 3000;
+
+// app.get("/", (req, res) => {
+//   res.send("Hello World!");
+// });
+
+// app.listen(PORT, () => {
+//   console.log(`Server is running on port ${PORT}`);
+// });
